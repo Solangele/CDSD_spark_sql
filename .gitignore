@@ -1,0 +1,7 @@
+data/
+ETL_distribue/data/
+Mohamed/lab-broadcast/data/
+*.csv
+*.parquet
+*.txt
+*.log
